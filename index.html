@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Lost & Found</h1>
+        <p>Lost something in college? Found something? Post it here.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- form to add a new item -->
+        <div class="form-box">
+            <h2>Post an Item</h2>
+            <form id="itemForm">
+                <label>Lost or Found?</label>
+                <select id="type">
+                    <option value="Lost">I Lost Something</option>
+                    <option value="Found">I Found Something</option>
+                </select>
+
+                <label>Item Name</label>
+                <input type="text" id="itemName" placeholder="eg. Black Wallet" required>
+
+                <label>Category</label>
+                <select id="category">
+                    <option>Electronics</option>
+                    <option>ID Card</option>
+                    <option>Wallet / Money</option>
+                    <option>Books / Notes</option>
+                    <option>Bottle</option>
+                    <option>Keys</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Place (Block / Room)</label>
+                <input type="text" id="place" placeholder="eg. Block 34, Room 201" required>
+
+                <label>Date</label>
+                <input type="date" id="date" required>
+
+                <label>Description</label>
+                <textarea id="desc" rows="3" placeholder="colour, brand, any mark etc."></textarea>
+
+                <label>Your Name</label>
+                <input type="text" id="personName" required>
+
+                <label>Contact (Phone / Email)</label>
+                <input type="text" id="contact" required>
+
+                <button type="submit">Post Item</button>
+            </form>
+        </div>
+
+        <!-- list of all items -->
+        <div class="list-box">
+            <h2>All Posts</h2>
+
+            <div class="filters">
+                <input type="text" id="search" placeholder="Search item or place...">
+                <select id="filterType">
+                    <option value="All">All</option>
+                    <option value="Lost">Lost</option>
+                    <option value="Found">Found</option>
+                </select>
+            </div>
+
+            <p id="count"></p>
+            <div id="itemList"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Made by Kunal Sharda | B.Tech CSE, LPU</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
